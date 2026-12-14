@@ -1,0 +1,10 @@
+{
+"TOTAL_MEMORY": 1073741824,
+"dataUrl": "Dlib.data.unityweb",
+"asmCodeUrl": "Dlib.asm.code.unityweb",
+"asmMemoryUrl": "Dlib.asm.memory.unityweb",
+"asmFrameworkUrl": "Dlib.asm.framework.unityweb",
+"backgroundUrl": "Dlib.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF"
+}

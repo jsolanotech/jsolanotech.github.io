@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> JSolano Tech </title>
+
+	<meta charset="utf-8">
+ 	<meta name="viewport" content="width=device-width, initial-scale=1">
+  	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+  	<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="css/jsolano-tech.css">
+
+</head>
+<!--<body data-spy="scroll" data-target=".navbar" data-offset="50">-->
+<body>
+
+    <div class="navbar navbar-inverse navbar-toggleable-md scrolled fixed-top"> <!-- nabvar-light hace las letras opacas, navbar-toggable-sm la hace que sea lineal en pantalla mientras sea mayor a small -->
+
+    <button id="toggler" class="navbar-toggler-right navbar-toggler" type="button" data-toggle="collapse" data-target="#barra"> <!-- Data toggle colapse, hace que la accion del boton sea colapsar lo que esta dentor del id de target, la clase nabar toggler hace que el objeto solo aparezca cuando es necesario, togler right hace que aparezca ala derecha -->
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    
+        <div class="navbar-brand"><!-- Navbar brand lo hace icono de marca -->
+          <a class="navbar-brand" href="#">
+    			<img src="img/logo.png" width="80.57" height="30" alt=""> <!-- alt es para que mustre otro icono o algo sino encontró el de src -->
+  			</a>
+
+            
+        </div>    
+        <div class="collapse navbar-collapse" id="barra"> <!-- collapse hace que los objetos dentro de este div desaparezcan al estrechar, navbar-collapse hace que solo lo haga cuando la navbar llega al punto donde es necesario hacerlo-->
+            <ul class="navbar-nav mr-auto smooth-scroll"> <!-- mr-auto hace que los objetos se distribuyan en la pantalla horizontalmente -->
+                <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">ABOUT ME</a></li>
+                <li class="nav-item"><a class="nav-link" href="projects/">PROJECTS</a></li>
+                <li class="nav-item"><a class="nav-link" href="media">ON THE MEDIA</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact-info">CONTACT INFO</a></li>
+            </ul>
+        </div>
+    </div>
+
+	<div id = "home" class="paralax">
+		<div class="paralax-text">
+			<h1>Juan Carlos Solano </h1>
+			<hr class="white-format">
+			<p><h2>Software engineer</h2></p>
+		</div>
+
+	</div>
+	<div id="about" class="container-fluid content-section welcome-box text-center"> 
+		<div class="row">
+			<div class="col-md-12">
+			<h1>WELCOME</h1>
+			</div>
+			<br>
+			<div class="col-sm-2"></div>
+			<div class="col-sm-8" style="padding-top: 10px;">
+				<p></p>
+			</div>
+
+
+		</div>
+	</div>
+
+	<hr class="short">
+
+	<div id="content-box">
+			
+	    <div class="container" id="about-section" style="padding-top: 100px;">
+	        <div class="row">
+	            <div class="col-lg-4 center-text-small">
+				<h3>ABOUT ME</h3>
+
+				<p style ="padding-top: 10px; text-align: justify;">Let me introduce myself, my name is Juan Carlos Solano, I am a Computer 
+				Scientist and a Business Administration Bachelor's Degree student at the University of Costa Rica. 
+				My passion is technology and most of my free time I use it to self improve, learn, 
+				and put in practice every new skill that I acquire.</p>
+
+				<p>If you want to know more about me and my personal achivements you can download my resume <span><a href="https://drive.google.com/open?id=0B5NwILD66CipSkhVbWdFNzVkcGc">from here!</a></span></p>
+
+				</div>
+				<div class="col-lg-4">
+					<img class="profile-picture mx-auto d-block" src="img/yo.jpg"> 
+				</div>
+
+				<div class="col-lg-4 center-text-small details" style="margin-top: 20px;">
+					<h5>Name:</h5> Juan Carlos Solano Flórez
+					<p><h5>Birth:</h5> 27 of August, 1994</p>
+					<h5>Nationality:</h5> Costa Rican
+				</div>
+
+			</div>
+		</div>
+		<div id = "projects-section"></div>
+		<br>
+		<div id = "projects" class="container-fluid" >
+		<hr class="short">
+			<div class="container center-text-small">
+				<h1 style="text-align: center;"> PROJECTS </h1>
+				<div class="row">
+					<div class="col-sm-12">
+						<br>
+						 Most of the time I'm searching for new and fun ways to use technology.<br>
+						 I truly believe there's no such thing as a boring topic on technology, from databases to video games and interactive technologies, as Microsoft Kinect and Oculus Rift, 
+						 there's magic on creating.
+						<br><br>
+						 <p>You can see some of my favorite works in <a href="projects">here.</a></p>
+						 <p>But there are still a lot more of awesome projects, to know more about them please contact me <a href="#contact-info"> here.</a></p>					
+
+					</div>
+				</div>
+			</div>
+		</div>
+		<!--<hr>-->
+		<div id = "contact-info" class="container-fluid" >
+			<div class="container">
+			<h1 style="text-align: center; padding-top: 40px;">CONTACT</h1>
+			<h3 style="text-align: center;  padding-top: 15px"> 
+				<p>"Some inspirational quote."</p>
+				<p style="margin-bottom: 30px;">- Some important guy</p>
+			</h3> 
+			<hr style="background-color: white;">
+			<div class="row" style="margin-top: 30px;">
+				<br>
+					<div class="col-sm-2"></div>
+					<div class="col-10">
+						<div class="row">
+							<p><a href="" class="contact-link">
+								<img class="contact-img" src="img/phone.png">(+506) 61993846
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="" class="contact-link"> 
+								<img class="contact-img" src="img/gmail.png">jsolanof.cr@gmail.com
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-small hide-medium"">
+								<img class="contact-img" src="img/linked.png">https://www.linkedin.com/in/juan-carlos-solano-bb914a144/
+							</a></p>
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-large">
+								<img class="contact-img" src="img/linked.png">Juan Carlos Solano
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-small  hide-medium">  
+								<img class="contact-img" src="img/twitter.png">https://twitter.com/jsolano2794
+							</a></p>
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-large">  
+								<img class="contact-img" src="img/twitter.png">jsolano2794
+							</a></p>
+						</div>
+					</div>
+			</div>
+			
+			</div>
+		</div>
+
+	<div id ="modal1" class="modal fade" role = "dialog">
+		<span class="close" onclick="document.getElementById('modal1').style.display='none'">&times;</span>
+	</div>
+
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+	<script src= "js/jsolano-tech.js" type="text/javascript"></script>
+	
+
+</body>
+</html>

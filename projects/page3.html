@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> JSolano Tech </title>
+
+	<meta charset="utf-8">
+ 	<meta name="viewport" content="width=device-width, initial-scale=1">
+  	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+  	<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/jsolano-tech.css">
+
+
+</head>
+<!--<body data-spy="scroll" data-target=".navbar" data-offset="50">-->
+<body>
+
+    <div class="navbar navbar-inverse navbar-toggleable-md scrolled fixed-top"> <!-- nabvar-light hace las letras opacas, navbar-toggable-sm la hace que sea lineal en pantalla mientras sea mayor a small -->
+
+	    <button id="toggler" class="navbar-toggler-right navbar-toggler" type="button" data-toggle="collapse" data-target="#barra"> <!-- Data toggle colapse, hace que la accion del boton sea colapsar lo que esta dentor del id de target, la clase nabar toggler hace que el objeto solo aparezca cuando es necesario, togler right hace que aparezca ala derecha -->
+	        <span class="navbar-toggler-icon"></span>
+	    </button>
+    
+        <div class="navbar-brand"><!-- Navbar brand lo hace icono de marca -->
+          <a class="navbar-brand" href="#">
+    			<img src="../img/logo.png" width="80.57" height="30" alt=""> <!-- alt es para que mustre otro icono o algo sino encontró el de src -->
+  			</a>
+
+            
+        </div>    
+        <div class="collapse navbar-collapse" id="barra"> <!-- collapse hace que los objetos dentro de este div desaparezcan al estrechar, navbar-collapse hace que solo lo haga cuando la navbar llega al punto donde es necesario hacerlo-->
+            <ul class="navbar-nav mr-auto smooth-scroll"> <!-- mr-auto hace que los objetos se distribuyan en la pantalla horizontalmente -->
+                <li class="nav-item"><a class="nav-link" href="../">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="../#about">ABOUT ME</a></li>
+                <li class="nav-item"><a class="nav-link" href="">PROJECTS</a></li>
+                <li class="nav-item"><a class="nav-link" href="../media/">ON THE MEDIA</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact-info">CONTACT INFO</a></li>
+            </ul>
+        </div>
+    </div>
+   	<div class="jumbotron align-self-center" id="home">
+        <div>
+			<div class="row">
+				<div class="col-md-12" style="margin-top: 50px;">
+				<h1>AWESOME PROJECTS</h1>
+				</div>
+				<br>
+			</div>
+			<div class="row">
+				<div class="col-sm-2"></div>
+				<div class="col-sm-8" style="padding-top: 20px;">
+					<p class="welcome-subtext" style="color:#e0e0e0;">
+					Welcome! In this page you can find some of my favorite works.
+					Each one of this projects covers a diferent area<br> (Android, Arduino, Cloud Storage and usage, raspberry pi, robotics, image processing, and interactive technologies like Leap Motion or Microsoft Kinect). <br>
+					Of course I couldn't put all my projects in here so if you want to know more about my projects, please <a href="#contact-info">contact me</a>.
+					</p>
+				</div>
+				<div id ="erotion" class="col-sm-2"></div>
+			</div>
+		</div>
+	</div>
+
+	<div id = "projects" class="container-fluid" ><!-- PROJECTS HOLDER -->
+
+		<div class="row">
+			<!--<div class="dropdown"><!-- DROPDOWN PARA SELECCIÓN -->
+			<!--  <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+			   	All
+			  </button>
+			  <div class="dropdown-menu" aria-labelledby="dropdownMenu">
+			    <button id="action1" class="dropdown-item principal-drop" type="button">All</button>
+			    <button id="action2" class="dropdown-item principal-drop" type="button">Videogames</button>
+			    <button class="dropdown-item principal-drop" type="button">3D Modeling</button>
+			  </div>
+			</div>-->
+
+			<div class="dropdown"><!-- DROPDOWN PARA VIDEOJUEGOS -->
+			  <button class="btn btn-primary dropdown-toggle hidden" type="button" id="dropdown-videogames" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+			   	All
+			  </button>
+			  <div class="dropdown-menu" aria-labelledby="dropdown-videogames">
+			    <button id="action1" class="dropdown-item videogame-drop" type="button">Cardboard</button>
+			    <button id="action2" class="dropdown-item videogame-drop" type="button">Kinect</button>
+			    <button id="action2" class="dropdown-item videogame-drop" type="button">Leap Motion</button>
+			    <button id="action2" class="dropdown-item videogame-drop" type="button">Touch interactive</button>
+			  </div>
+			</div>
+		</div>
+
+		<!-- PROYECT HOLDER Build Master-->
+		<div id="build"  class="container-fluid c2">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a class="project-title" data-toggle="collapse" href="#extraBM" aria-expanded="false" aria-controls="extra4">
+					  <h3>Build Master</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">With Build Master the users are able to create their own cities and practice the English language.
+		 	 		</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-bm1" >
+						<img  id = "img-extraBM" class="proyect-image" src="img/bm-icon.jpg" > <!-- EL ID REPRESENTA SU NOMBRE EN EL EXTRA DEL 3 PANEL -->
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extraBM">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">
+						Following the requeriments of the city presented by the software, the users can use their imagination and create new cities as they practice the prepositions of place and the usage of the English language.
+						<br>
+						<br>This was a communal work from the University of Costa Rica, if you want a now more about this project and it's results <a href="../media/">click here</a>.
+						</p>
+						<p class="info-text col-lg-10">You can download the project and use it without any limitations, the softwares and documentation can be found in <a href="https://drive.google.com/open?id=0B5NwILD66CipTVBTVVhsT1c0QnM">here</a>.</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle ">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-bm1" >
+								<img  class="proyect-body-image col-5" src="img/bm1.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-bm2" >
+								<img  class="proyect-body-image col-5" src="img/bm2.jpg" >
+							</a>
+						</div>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-bm3" >
+								<img  class="proyect-body-image col-5" src="img/bm3.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-bm4" >
+								<img  class="proyect-body-image col-5" src="img/bm4.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								<!--<a href="">Source code</a>-->
+								<p style="margin-top: 5px;"><a href="https://drive.google.com/open?id=0B5NwILD66CipZ3hiNDNqSk5iNTA">Download the project</a></p>
+							</div>
+						</div>
+					</div>
+					<!--Panel del video-->
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large">Video</p>
+					 	<div class="embed-responsive embed-responsive-16by9  center-block">
+								<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/8vJxSx5_erE" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+					</div>
+				<!--segundo links para source code y download-->
+					<div class="row">
+						<div class="col-12 hide-large" style="margin-top: 20px;">
+							<!--<a href="">Source code</a>-->
+							<p style="margin-top: 5px;"><a href="https://drive.google.com/open?id=0B5NwILD66CipZ3hiNDNqSk5iNTA">Download the project</a></p>
+						</div>
+					</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extraBM" class="col-md-8 hidden" data-toggle="collapse" href="#extraBM" aria-expanded="false" aria-controls="extra2">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extraBM" class="col-md-8" data-toggle="collapse" href="#extraBM" aria-expanded="false" aria-controls="extra2">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT HOLDER BUILD MASTER-->
+
+		<!-- PROYECT HOLDER Animatronics-->
+		<div  class="container-fluid c1">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a id="titulo1" class="project-title" data-toggle="collapse" href="#extraMummy" aria-expanded="false" aria-controls="extra1">
+					  <h3>Mummy Animatronic</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">This project consists of an animatronic mummy, it's purpose is to teach interesting facts about the ancient egypt to the visitors.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-mummy" >
+						<img  id = "img-extraMummy" class="proyect-image" src="img/m-icon.jpg" >
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extraMummy">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">
+							This animatronic is located on the Children's Museum of Costa Rica, it uses proximity and infrared sensors to detect the vistors and teach them all of what he knows.
+							The body made of glassfiber was created and painted by Jorge Chica Ramirez.
+						</p>
+					</div>
+					</div>
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large">Video</p>
+						<div id="carouselControlsMummy" class="col-11 carousel slide" data-interval="false" data-ride="carousel">
+						  <div class="carousel-inner" role="listbox">
+  							    <div class="carousel-item active">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/FUB9mKQI03g" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						    <div class="carousel-item">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/TwqnWnKj1Xw" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+
+						  </div>
+					  		<a class="carousel-control-prev video-left-arrow" href="#carouselControlsMummy" role="button" data-slide="prev">
+						    <span class="carousel-control-prev-icon"  aria-hidden="true"></span>
+						    <span class="sr-only">Previous</span>
+						  </a>
+						  <a class="carousel-control-next video-right-arrow" href="#carouselControlsMummy" role="button" data-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="sr-only">Next</span>
+						  </a>
+						</div>
+
+					</div>
+				</div>
+				<!--segundo links para source code y download-->
+				<div class="row">
+					<!--<div class="col-12 hide-large" style="margin-top: 20px;">
+						<a href="">Source code</a>
+						<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+					</div>-->
+				</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extraMummy" class="col-md-8 hidden" data-toggle="collapse" href="#extraMummy" aria-expanded="false" aria-controls="extraMummy">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extraMummy" class="col-md-8" data-toggle="collapse" href="#extraMummy" aria-expanded="false" aria-controls="extraMummy">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT Animatronics-->
+
+		<!-- PROYECT HOLDER ROBOT BACKPACK-->
+		<div  class="container-fluid c1">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a id="titulo1" class="project-title" data-toggle="collapse" href="#extraRobot" aria-expanded="false" aria-controls="extraRobot">
+					  <h3>Robot backpack (in process)</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">This project consists of a backpack that reads the position of the users backs and gives them advices about good posture.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-rback" >
+						<img  id = "img-extraRobot" class="proyect-image" src="img/robot-backpack.jpg" >
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extraRobot">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">
+							The robot backpack has in it a high fidelity gyro-sensor that detects the way the user uses the backpack, 
+							if their position is not the correct one the backpack will make pain faces and give advices about the correct way of wearing a backpack.
+							If the user wears the backpack in the correct way, the backpack will congratulate the user.
+					</div>
+					</div>
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large">Video</p>
+						<div id="carouselControlsRobot" class="col-11 carousel slide" data-interval="false" data-ride="carousel">
+						  <div class="carousel-inner" role="listbox">
+  							    <div class="carousel-item active">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/9mCaPKLJpYU" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						    <div class="carousel-item">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/_CFFgWBIHuw" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+
+						  </div>
+					  		<a class="carousel-control-prev video-left-arrow" href="#carouselControlsRobot" role="button" data-slide="prev">
+						    <span class="carousel-control-prev-icon"  aria-hidden="true"></span>
+						    <span class="sr-only">Previous</span>
+						  </a>
+						  <a class="carousel-control-next video-right-arrow" href="#carouselControlsRobot" role="button" data-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="sr-only">Next</span>
+						  </a>
+						</div>
+
+					</div>
+				</div>
+				<!--segundo links para source code y download-->
+				<div class="row">
+					<!--<div class="col-12 hide-large" style="margin-top: 20px;">
+						<a href="">Source code</a>
+						<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+					</div>-->
+				</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extraRobot" class="col-md-8 hidden" data-toggle="collapse" href="#extraRobot" aria-expanded="false" aria-controls="extraRobot">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extraRobot" class="col-md-8" data-toggle="collapse" href="#extraRobot" aria-expanded="false" aria-controls="extraRobot">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT ROBOT BACKPACK-->
+
+		<!-- PROYECT HOLDER DinoCabezas-->
+		<div  class="container-fluid c1">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a id="titulo1" class="project-title" data-toggle="collapse" href="#extraDinoCabezas" aria-expanded="false" aria-controls="extraDinoCabezas">
+					  <h3>Dino Heads</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">Dino Heads detects the bodies of the users and then transform their heads and hands into dinosaurs' heads and claws or paws.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-dh" >
+						<img  id = "img-extraDinoCabezas" class="proyect-image" src="img/dc-icon.jpg" >
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extraDinoCabezas">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">Dino Heads uses the Microsoft Kinect Camera V2 to detect as many as four users at a time.
+							Has a range of over 3 meters and works even with dim or no light.
+						</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle ">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-dh" >
+								<img  class="proyect-body-image col-5 center-block" src="img/dc1.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-dh2" >
+								<img  class="proyect-body-image col-5" src="img/dc2.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<!--<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								<a href="">Source code</a>
+								<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+							</div>-->
+						</div>
+					</div>
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large">Video</p>
+						<div id="carouselControlsDinoCabezas" class="col-11 carousel slide" data-interval="false" data-ride="carousel">
+						  <div class="carousel-inner" role="listbox">
+  							    <div class="carousel-item active">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/kx8ZVyN4344" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						    <div class="carousel-item">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/Ye4xWCI0cuY" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+
+						  </div>
+					  		<a class="carousel-control-prev video-left-arrow" href="#carouselControlsDinoCabezas" role="button" data-slide="prev">
+						    <span class="carousel-control-prev-icon"  aria-hidden="true"></span>
+						    <span class="sr-only">Previous</span>
+						  </a>
+						  <a class="carousel-control-next video-right-arrow" href="#carouselControlsDinoCabezas" role="button" data-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="sr-only">Next</span>
+						  </a>
+						</div>
+
+					</div>
+				</div>
+				<!--segundo links para source code y download-->
+				<div class="row">
+					<!--<div class="col-12 hide-large" style="margin-top: 20px;">
+						<a href="">Source code</a>
+						<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+					</div>-->
+				</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extraDinoCabezas" class="col-md-8 hidden" data-toggle="collapse" href="#extraDinoCabezas" aria-expanded="false" aria-controls="extraDinoCabezas">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extraDinoCabezas" class="col-md-8" data-toggle="collapse" href="#extraDinoCabezas" aria-expanded="false" aria-controls="extraDinoCabezas">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT HOLDER DinoCabezas-->
+	
+	</div>
+		<!--<hr>-->
+
+		<nav aria-label="Page navigation example">
+		  <ul class="pagination justify-content-center">
+		    <li class="page-item">
+		      <a class="page-link" href="page2.html" tabindex="-1">Previous</a>
+		    </li>
+		    <li class="page-item"><a class="page-link" href="index.html">1</a></li>
+		    <li class="page-item"><a class="page-link" href="page2.html">2</a></li>
+		 	<li class="page-item  active"><a class="page-link" href="#">3</a></li>
+		    <li class="page-item disabled">
+		      <a class="page-link" href="#">Next</a>
+		    </li>
+		  </ul>
+		</nav>
+		<!-- CONTACT INFORMATION -->
+
+		<div id = "contact-info" class="container-fluid" >
+			<div class="container">
+			<h1 style="text-align: center; padding-top: 40px;">CONTACT</h1>
+			<h3 style="text-align: center;  padding-top: 15px"> 
+				<p>"Some inspirational quote."</p>
+				<p style="margin-bottom: 30px;">- Some important guy</p>
+			</h3> 
+			<hr style="background-color: white;">
+			<div class="row" style="margin-top: 30px;">
+				<br>
+					<div class="col-sm-2"></div>
+					<div class="col-10">
+						<div class="row">
+							<p><a href="" class="contact-link">
+								<img class="contact-img" src="../img/phone.png">(+506) 61993846
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="" class="contact-link"> 
+								<img class="contact-img" src="../img/gmail.png">jsolanof.cr@gmail.com
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-small hide-medium"">
+								<img class="contact-img" src="../img/linked.png">https://www.linkedin.com/in/juan-carlos-solano-bb914a144/
+							</a></p>
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-large">
+								<img class="contact-img" src="../img/linked.png">Juan Carlos Solano
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-small  hide-medium">  
+								<img class="contact-img" src="../img/twitter.png">https://twitter.com/jsolano2794
+							</a></p>
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-large">  
+								<img class="contact-img" src="../img/twitter.png">jsolano2794
+							</a></p>
+						</div>
+					</div>
+			</div>
+			
+			</div>
+		</div>
+		<!-- FIN CONTACT INFORMATION -->		
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+	<script src= "../js/jsolano-tech.js" type="text/javascript"></script>
+	
+<!-- MODALS -->
+
+<div id="modal-bm1" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/bm1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-bm2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/bm2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-bm3" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/bm3.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-bm4" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/bm4.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-mummy" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/m-icon.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-rback" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/robot-backpack.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-dh" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/dc1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-dh2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/dc2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<!-- FIN MODALS -->	
+</body>
+</html>

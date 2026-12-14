@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> JSolano Tech </title>
+
+	<meta charset="utf-8">
+ 	<meta name="viewport" content="width=device-width, initial-scale=1">
+  	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+  	<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/jsolano-tech.css">
+	
+</head>
+<!--<body data-spy="scroll" data-target=".navbar" data-offset="50">-->
+<body>
+
+    <div class="navbar navbar-inverse navbar-toggleable-md scrolled fixed-top"> <!-- nabvar-light hace las letras opacas, navbar-toggable-sm la hace que sea lineal en pantalla mientras sea mayor a small -->
+
+    <button id="toggler" class="navbar-toggler-right navbar-toggler" type="button" data-toggle="collapse" data-target="#barra"> <!-- Data toggle colapse, hace que la accion del boton sea colapsar lo que esta dentor del id de target, la clase nabar toggler hace que el objeto solo aparezca cuando es necesario, togler right hace que aparezca ala derecha -->
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    
+        <div class="navbar-brand"><!-- Navbar brand lo hace icono de marca -->
+          <a class="navbar-brand" href="#">
+    			<img src="../img/logo.png" width="80.57" height="30" alt=""> <!-- alt es para que mustre otro icono o algo sino encontró el de src -->
+  			</a>
+
+            
+        </div>    
+        <div class="collapse navbar-collapse" id="barra"> <!-- collapse hace que los objetos dentro de este div desaparezcan al estrechar, navbar-collapse hace que solo lo haga cuando la navbar llega al punto donde es necesario hacerlo-->
+            <ul class="navbar-nav mr-auto smooth-scroll"> <!-- mr-auto hace que los objetos se distribuyan en la pantalla horizontalmente -->
+                <li class="nav-item"><a class="nav-link" href="../">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="../#about">ABOUT ME</a></li>
+                <li class="nav-item"><a class="nav-link" href="../projects/">PROJECTS</a></li>
+                <li class="nav-item"><a class="nav-link" href="">ON THE MEDIA</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact-info">CONTACT INFO</a></li>
+            </ul>
+        </div>
+    </div>
+   	 <div class="jumbotron jumbotron-media align-self-center" id="home">
+		<div class="row">
+			<div class="col-md-12" style="margin-top: 50px;">
+			<h1>ON THE MEDIA</h1>
+			</div>
+			<br>
+		</div>
+	</div>
+		
+		<!-- MODALS -->	
+		<div id="modal-tcu" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+		  <div class="modal-dialog  modal-lg">
+		    <div class="modal-content">
+		      <div class="modal-header">
+		        <button type="button" class="close" data-dismiss="modal">&times;</button>
+		      </div>
+		      <div class="modal-body">
+				<img class="img-fluid img-centered" src="img/tcu-image1.jpg">
+		      </div>
+		    </div>
+		  </div>
+		</div>
+		<div id="modal-gen" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+		  <div class="modal-dialog  modal-lg">
+		    <div class="modal-content">
+		      <div class="modal-header">
+		        <button type="button" class="close" data-dismiss="modal">&times;</button>
+		      </div>
+		      <div class="modal-body">
+				<img class="img-fluid img-centered" src="img/genE.jpg">
+		      </div>
+		    </div>
+		  </div>
+		</div>
+		<div id="modal-dragon" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+		  <div class="modal-dialog  modal-lg">
+		    <div class="modal-content">
+		      <div class="modal-header">
+		        <button type="button" class="close" data-dismiss="modal">&times;</button>
+		      </div>
+		      <div class="modal-body">
+				<img class="img-fluid img-centered" src="img/dragon.jpg">
+		      </div>
+		    </div>
+		  </div>
+		</div>
+				<div id="modal-peni" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+		  <div class="modal-dialog  modal-lg">
+		    <div class="modal-content">
+		      <div class="modal-header">
+		        <button type="button" class="close" data-dismiss="modal">&times;</button>
+		      </div>
+		      <div class="modal-body">
+				<img class="img-fluid img-centered" src="img/peni.jpg">
+		      </div>
+		    </div>
+		  </div>
+		</div>
+		<!-- FIN MODALS -->	
+
+
+		<div id = "projects" class="container-fluid" >
+
+		<div class="row">
+			<!--<div class="dropdown"><!-- DROPDOWN PARA SELECCIÓN -->
+			<!--  <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+			   	All
+			  </button>
+			  <div class="dropdown-menu" aria-labelledby="dropdownMenu">
+			    <button id="action1" class="dropdown-item principal-drop" type="button">All</button>
+			    <button id="action2" class="dropdown-item principal-drop" type="button">Videogames</button>
+			    <button class="dropdown-item principal-drop" type="button">3D Modeling</button>
+			  </div>
+			</div>-->
+
+			<div class="dropdown"><!-- DROPDOWN PARA VIDEOJUEGOS -->
+			  <button class="btn btn-primary dropdown-toggle hidden" type="button" id="dropdown-videogames" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+			   	All
+			  </button>
+			  <div class="dropdown-menu" aria-labelledby="dropdown-videogames">
+			    <button id="action1" class="dropdown-item videogame-drop" type="button">Cardboard</button>
+			    <button id="action2" class="dropdown-item videogame-drop" type="button">Kinect</button>
+			    <button id="action2" class="dropdown-item videogame-drop" type="button">Leap Motion</button>
+			    <button id="action2" class="dropdown-item videogame-drop" type="button">Touch interactive</button>
+			  </div>
+			</div>
+		</div>
+
+
+	<!-- PROYECT HOLDER TCU-->
+			<div  class="container-fluid c1">
+				<div class="row"> <!-- Row titulo y subtitulo -->
+					<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+					<div class="col-md-5">
+						<a id="titulo1" class="project-title" data-toggle="collapse" href="#extraTCU" aria-expanded="false" aria-controls="extra1">
+						  <h3>Projects TCU - 2016 </h3><!--Titulo del proyecto-->
+					  	</a>
+			 	 		<p class="subtext">On 2016 as part of my communal work three projects Build Master, Lyrics Master, and Stories Creator where given away to more than 30 schools on the country as a initiative of the Faculty of Letters from University of Costa Rica to improve the teaching of the 
+			 	 		English language in public schools of Costa Rica.</p> <!--subtexto del proyecto-->
+					</div>
+					<div class="col-md-2"> <!--icono circular del proyecto-->
+						<a href="" data-toggle="modal" data-target= "#modal-tcu" >
+							<img  id = "img-extraTCU" class="proyect-image" src="img/tcu-icon.jpg" >
+						</a>
+					</div>
+				</div>
+				<div class="collapse" id="extraTCU">
+					<div class="row">
+
+						<div class="col-sm-2"></div>
+
+						<div  class="col-md-4">
+						<div class="row"><!--datos extra proyecto-->
+							<p class="col-lg-10 info-text">
+								This project started as a communal consisting of the development of a tool for the teaching of the English language to be used on the school unidad pedagógica José Rafael Araya Rojas, organized by the Faculty of Letters from University of Costa Rica.
+								After the development of the softwares consisting of <a href="../projects/page3.html#build">Build Master</a>, <a href="../projects/page2.html#lyrics">Lyrics Master</a>, and <a href="../projects/#stories">Stories Creator</a>, the project was pick up by the English Advisor of MEP (Public Education Ministry) Ezequiel Rojas and the project director Marcela Quesada, 
+								who decided to use the software on schools all over the country.
+							</p>
+						</div>
+							<!--IMAGENES DEL PROYECTO-->
+						
+							<div class="row"><!--Links al source code y download -->
+								<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+									<p style="margin-top: 5px;">To learn more about the projects <a href="../projects/">click here</a>.</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-6" style="margin-top: 10px;">
+							<p class="subtitle hide-large center-text-small">Images</p>
+							<div id="carouselControlsTCU" class="col-11 carousel slide" data-ride="carousel">
+							  <div class="carousel-inner" role="listbox">
+							    <div class="carousel-item active">
+	  								<a href="" data-toggle="modal" data-target= "#myModal" >
+										<img style="max-width: 100%;" src="img/tcu-image1.jpg" >
+									</a>
+							    </div>
+							    <div class="carousel-item">
+	  								<a href="" data-toggle="modal" data-target= "#myModal" >
+										<img style="max-width: 100%;" src="img/tcu-image2.jpg" >
+									</a>
+							    </div>
+							    <div class="carousel-item">
+	  								<a href="" data-toggle="modal" data-target= "#myModal" >
+										<img style="max-width: 100%;" src="img/tcu-image3.jpg" >
+									</a>
+							    </div>
+							  </div>
+						  		<a class="carousel-control-prev video-left-arrow" href="#carouselControlsTCU" role="button" data-slide="prev">
+							    <span class="carousel-control-prev-icon"  aria-hidden="true"></span>
+							    <span class="sr-only">Previous</span>
+							  </a>
+							  <a class="carousel-control-next video-right-arrow" href="#carouselControlsTCU" role="button" data-slide="next">
+							    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+							    <span class="sr-only">Next</span>
+							  </a>
+							</div>
+
+						</div>
+					</div>
+					<!--segundo links para source code y download-->
+						<div class="row">
+							<div class="col-12 hide-large" style="margin-top: 20px;">
+								<!-- <a href="">Source code</a> -->
+								<p style="margin-top: 5px;">To learn more about the projects <a href="">click here</a>.</p>
+							</div>
+						</div>
+				</div>
+				<div class="row">
+
+					<div class="col-sm-2"></div>
+					<!-- Links para expandir la info -->
+					<a id ="contract-extraTCU" class="col-md-8 hidden" data-toggle="collapse" href="#extraTCU" aria-expanded="false" aria-controls="extraTCU">
+				  		Hide <i class="fa fa-caret-up"></i>
+					</a>
+					<a id="expand-extraTCU" class="col-md-8" data-toggle="collapse" href="#extraTCU" aria-expanded="false" aria-controls="extraTCU">
+				  		Show more <i class="fa fa-caret-down"></i>
+					</a>
+				</div>
+				<hr class="limiter">
+			</div>
+			<!-- FIN PROYECT HOLDER TCU-->
+			<!-- PROYECT HOLDER ALIFE-->
+			<div id="alife" class="container-fluid c2">
+				<div class="row"> <!-- Row titulo y subtitulo -->
+					<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+					<div class="col-md-5">
+						<a class="project-title" data-toggle="collapse" href="#extraAlife" aria-expanded="false" aria-controls="extra2">
+						  <h3>Project Alife - Generación E 2014</h3><!--Titulo del proyecto-->
+					  	</a>
+			 	 		<p class="subtext">The project Alife won first regional place and second nation wide on Generación E 2014.</p> <!--subtexto del proyecto-->
+					</div>
+					<div class="col-md-2"> <!--icono circular del proyecto-->
+						<a href="" data-toggle="modal" data-target= "#modal-gen" >
+							<img  id = "img-extraAlife" class="proyect-image" src="img/genE-icon.jpg" >
+						</a>
+					</div>
+				</div>
+				<div class="collapse" id="extraAlife">
+					<div class="row">
+
+						<div class="col-sm-2"></div>
+
+						<div  class="col-lg-4">
+							<div class="row"><!--datos extra proyecto-->
+								<p class="col-lg-10 info-text">
+								Currently I'm studying Business Administration at University of Costa Rica.
+								During my first year of Business Administration we had the oportunity of think about a business idea, and if it was interesting enough it could compete on Generación E.
+								Alife started as an idea for a new and interactive way for explaining some school subjects, by using an android device and Augmented Reality technology. 
+								The first examples was an app that explained the big bang theory, the creation of the solar system and the life on earth by 3D projections positioned over a card.
+								The project Alife won first regional place and second nation wide on Generación E 2014.
+
+								<p class="col-lg-10 info-text">If you want to know more about the project <a href="../projects/page2.html#solar">click here</a>.</p>
+								<p class="col-lg-10 info-text">If you want to see the article released on the newspaper "El financiero" <a href="http://www.elfinancierocr.com/pymes/realidad_aumentada-tecnologia-software-Generacion_E-UCR-Universidad_de_Costa_Rica-Direccion_de_Empresas-Informatica-aplicacion-Alife_0_554944501.html">click here</a>.</p>
+
+								</p>
+							</div>
+						</div>
+						<div col-lg-6>
+							<img class="panel-image" src="img/genE.jpg">
+						</div>
+					</div>
+					<!--segundo links para source code y download-->
+						<div class="row">
+							<!-- <div class="col-12 hide-large" style="margin-top: 20px;">
+								<a href="">Source code</a>
+								<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+							</div>-->
+						</div>
+				</div>
+				<div class="row">
+
+					<div class="col-sm-2"></div>
+					<!-- Links para expandir la info -->
+					<a id ="contract-extraAlife" class="col-md-8 hidden" data-toggle="collapse" href="#extraAlife" aria-expanded="false" aria-controls="extra2">
+				  		Hide <i class="fa fa-caret-up"></i>
+					</a>
+					<a id="expand-extraAlife" class="col-md-8" data-toggle="collapse" href="#extraAlife" aria-expanded="false" aria-controls="extra2">
+				  		Show more <i class="fa fa-caret-down"></i>
+					</a>
+				</div>
+				<hr class="limiter">
+			</div>
+			<!-- FIN PROYECT HOLDER ALIFE-->
+
+			<!-- PROYECT HOLDER DRAGONES-->
+			<div class="container-fluid c2">
+				<div class="row"> <!-- Row titulo y subtitulo -->
+					<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+					<div class="col-md-5">
+						<a class="project-title" data-toggle="collapse" href="#extraDragon" aria-expanded="false" aria-controls="extra2">
+						  <h3>Dragon World - 2016</h3><!--Titulo del proyecto-->
+					  	</a>
+			 	 		<p class="subtext">Dragon World was a initiative of the Children's Museum (Museo de los Niños) of Costa Rica, consisting of a dragon themed interactive exposition.</p> <!--subtexto del proyecto-->
+					</div>
+					<div class="col-md-2"> <!--icono circular del proyecto-->
+						<a href="" data-toggle="modal" data-target= "#modal-dragon" >
+							<img  id = "img-extraDragon" class="proyect-image" src="img/dragon-icon.jpg" >
+						</a>
+					</div>
+				</div>
+				<div class="collapse" id="extraDragon">
+					<div class="row">
+
+						<div class="col-sm-2"></div>
+						<!--Panel del video-->
+						<div class="col-md-6" style="margin-top: 10px;">
+							<p class="subtitle hide-large center-text-small">Video</p>
+						 	<div class="embed-responsive embed-responsive-16by9  center-block">
+									<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/jXEVK7Vi1x0" frameborder="0" allowfullscreen></iframe>
+							</div>
+						</div>
+					</div>
+				
+				</div>
+				<div class="row">
+
+					<div class="col-sm-2"></div>
+					<!-- Links para expandir la info -->
+					<a id ="contract-extraDragon" class="col-md-8 hidden" data-toggle="collapse" href="#extraDragon" aria-expanded="false" aria-controls="extra2">
+				  		Hide <i class="fa fa-caret-up"></i>
+					</a>
+					<a id="expand-extraDragon" class="col-md-8" data-toggle="collapse" href="#extraDragon" aria-expanded="false" aria-controls="extra2">
+				  		Show more <i class="fa fa-caret-down"></i>
+					</a>
+				</div>
+				<hr class="limiter">
+			</div>
+			<!-- FIN PROYECT HOLDER DRAGONES-->
+
+		
+			<!-- PROYECT HOLDER PENITENCIARIO-->
+			<div class="container-fluid c2">
+				<div class="row"> <!-- Row titulo y subtitulo -->
+					<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+					<div class="col-md-5">
+						<a class="project-title" data-toggle="collapse" href="#extraPeni" aria-expanded="false" aria-controls="extra2">
+						  <h3>Penitentiary Museum of Costa Rica - 2017</h3><!--Titulo del proyecto-->
+					  	</a>
+			 	 		<p class="subtext">The Penitentiary Museum of Costa Rica opened it's doors on February, 2017.
+						The museum tells the story of the "Peni" using interactive panels and projections, to immerse the user on the experience.
+			 	 		</p> <!--subtexto del proyecto-->
+					</div>
+					<div class="col-md-2"> <!--icono circular del proyecto-->
+						<a href="" data-toggle="modal" data-target= "#modal-peni" >
+							<img  id = "img-extraPeni" class="proyect-image" src="img/peni-icon.jpg" >
+						</a>
+					</div>
+				</div>
+				<div class="collapse" id="extraPeni">
+					<div class="row">
+
+						<div class="col-sm-2"></div>
+
+						<!--Panel del video-->
+						<div class="col-md-6" style="margin-top: 10px;">
+							<p class="subtitle hide-large center-text-small">Video</p>
+						 	<div class="embed-responsive embed-responsive-16by9  center-block">
+									<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/vdyuq5A7vgU" frameborder="0" allowfullscreen></iframe>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+
+					<div class="col-sm-2"></div>
+					<!-- Links para expandir la info -->
+					<a id ="contract-extraPeni" class="col-md-8 hidden" data-toggle="collapse" href="#extraPeni" aria-expanded="false" aria-controls="extra2">
+				  		Hide <i class="fa fa-caret-up"></i>
+					</a>
+					<a id="expand-extraPeni" class="col-md-8" data-toggle="collapse" href="#extraPeni" aria-expanded="false" aria-controls="extra2">
+				  		Show more <i class="fa fa-caret-down"></i>
+					</a>
+				</div>
+				<hr class="limiter">
+			</div>
+			<!-- FIN PROYECT HOLDER PENITENCIARIO-->
+
+		</div>
+		<!--<hr>-->
+		<!-- CONTACT INFORMATION -->
+		<div id = "contact-info" class="container-fluid" >
+			<div class="container">
+			<h1 style="text-align: center; padding-top: 40px;">CONTACT</h1>
+			<h3 style="text-align: center;  padding-top: 15px"> 
+				<p>"Some inspirational quote."</p>
+				<p style="margin-bottom: 30px;">- Some important guy</p>
+			</h3> 
+			<hr style="background-color: white;">
+			<div class="row" style="margin-top: 30px;">
+				<br>
+					<div class="col-sm-2"></div>
+					<div class="col-10">
+						<div class="row">
+							<p><a href="" class="contact-link">
+								<img class="contact-img" src="../img/phone.png">(+506) 61993846
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="" class="contact-link"> 
+								<img class="contact-img" src="../img/gmail.png">jsolanof.cr@gmail.com
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-small hide-medium"">
+								<img class="contact-img" src="../img/linked.png">https://www.linkedin.com/in/juan-carlos-solano-bb914a144/
+							</a></p>
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-large">
+								<img class="contact-img" src="../img/linked.png">Juan Carlos Solano
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-small  hide-medium">  
+								<img class="contact-img" src="../img/twitter.png">https://twitter.com/jsolano2794
+							</a></p>
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-large">  
+								<img class="contact-img" src="../img/twitter.png">jsolano2794
+							</a></p>
+						</div>
+					</div>
+			</div>
+			
+			</div>
+		</div>
+		<!-- FIN CONTACT INFORMATION -->		
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+	<script src= "../js/jsolano-tech.js" type="text/javascript"></script>
+	
+
+</body>
+</html>

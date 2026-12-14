@@ -1,0 +1,20 @@
+#result{
+	font-weight: bold;
+}
+
+#circle{
+
+	height: 100px;
+	width: 100px;
+	border-radius: 50%;
+	background-color: white;
+}
+
+#square{
+
+	height: 100px;
+	width: 100px;
+	background-color: red;
+	background-color: white;
+	display: background-color
+}

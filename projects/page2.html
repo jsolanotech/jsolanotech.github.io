@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> JSolano Tech </title>
+
+	<meta charset="utf-8">
+ 	<meta name="viewport" content="width=device-width, initial-scale=1">
+  	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+  	<link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="../css/jsolano-tech.css">
+
+
+</head>
+<!--<body data-spy="scroll" data-target=".navbar" data-offset="50">-->
+<body>
+
+    <div class="navbar navbar-inverse navbar-toggleable-md scrolled fixed-top"> <!-- nabvar-light hace las letras opacas, navbar-toggable-sm la hace que sea lineal en pantalla mientras sea mayor a small -->
+
+	    <button id="toggler" class="navbar-toggler-right navbar-toggler" type="button" data-toggle="collapse" data-target="#barra"> <!-- Data toggle colapse, hace que la accion del boton sea colapsar lo que esta dentor del id de target, la clase nabar toggler hace que el objeto solo aparezca cuando es necesario, togler right hace que aparezca ala derecha -->
+	        <span class="navbar-toggler-icon"></span>
+	    </button>
+    
+        <div class="navbar-brand"><!-- Navbar brand lo hace icono de marca -->
+          <a class="navbar-brand" href="#">
+    			<img src="../img/logo.png" width="80.57" height="30" alt=""> <!-- alt es para que mustre otro icono o algo sino encontró el de src -->
+  			</a>
+
+            
+        </div>    
+        <div class="collapse navbar-collapse" id="barra"> <!-- collapse hace que los objetos dentro de este div desaparezcan al estrechar, navbar-collapse hace que solo lo haga cuando la navbar llega al punto donde es necesario hacerlo-->
+            <ul class="navbar-nav mr-auto smooth-scroll"> <!-- mr-auto hace que los objetos se distribuyan en la pantalla horizontalmente -->
+                <li class="nav-item"><a class="nav-link" href="../">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="../#about">ABOUT ME</a></li>
+                <li class="nav-item"><a class="nav-link" href="">PROJECTS</a></li>
+                <li class="nav-item"><a class="nav-link" href="../media/">ON THE MEDIA</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact-info">CONTACT INFO</a></li>
+            </ul>
+        </div>
+    </div>
+   	<div class="jumbotron align-self-center" id="home">
+        <div>
+			<div class="row">
+				<div class="col-md-12" style="margin-top: 50px;">
+				<h1>AWESOME PROJECTS</h1>
+				</div>
+				<br>
+			</div>
+			<div class="row">
+				<div class="col-sm-2"></div>
+				<div class="col-sm-8" style="padding-top: 20px;">
+					<p class="welcome-subtext" style="color:#e0e0e0;">
+					Welcome! In this page you can find some of my favorite works.
+					Each one of this projects covers a diferent area<br> (Android, Arduino, Cloud Storage and usage, raspberry pi, robotics, image processing, and interactive technologies like Leap Motion or Microsoft Kinect). <br>
+					Of course I couldn't put all my projects in here so if you want to know more about my projects, please <a href="#contact-info">contact me</a>.
+					</p>
+				</div>
+				<div id ="erotion" class="col-sm-2"></div>
+			</div>
+		</div>
+	</div>
+
+	<div id = "projects" class="container-fluid" ><!-- PROJECTS HOLDER -->
+
+
+		<!-- PROYECT HOLDER LYRICS MASTER-->
+		<div id = "lyrics" class="container-fluid c2">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a class="project-title" data-toggle="collapse" href="#extra7" aria-expanded="false" aria-controls="extra4">
+					  <h3>Lyrics Master</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">The project Lyrics Master consists of 3 computer programs for creating and using "Fill in the blanks" type exercises.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-lm1" >
+						<img  id = "img-extra7" class="proyect-image" src="img/lm-icon.jpg" > <!-- EL ID REPRESENTA SU NOMBRE EN EL EXTRA DEL 3 PANEL -->
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extra7">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">
+						Lyrics Master was created for the MEP (Public Education Ministry) of Costa Rica,  in an effort of teaching the English language in a fun and interactive way. This and other 2 projects where given as a gift to more than 30 schools of the country.
+						<br>The project uses the capabilities of Google Drive API as a free cloud database, for the teacher to use in the case they need to upload exercises of the type "Fill the blanks" and that the students could download, but also Lyrics Master has the ability of working offline with the creation of zip files that then can be use in another computer.
+						<br>This was a communal work from the University of Costa Rica, if you want a now more about this project and it's results <a href="../media/">click here</a>.
+						</p>
+						<p class="info-text col-lg-10">You can download the project and use it without any limitations, the softwares and documentation can be found in <a href="https://drive.google.com/open?id=0B5NwILD66CipVkd6UjZkckR1NDg">here</a>.</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle ">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-lm1" >
+								<img  class="proyect-body-image col-5" src="img/lm1.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-lm2" >
+								<img  class="proyect-body-image col-5" src="img/lm2.jpg" >
+							</a>
+						</div>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-lm3" >
+								<img  class="proyect-body-image col-5" src="img/lm3.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-lm4" >
+								<img  class="proyect-body-image col-5" src="img/lm4.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								<!--<a href="">Source code</a>-->
+								<p style="margin-top: 5px;"><a href="https://drive.google.com/open?id=0B5NwILD66CipVkd6UjZkckR1NDg">Download the project</a></p>
+							</div>
+						</div>
+					</div>
+					<!--Panel del video-->
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large ">Video</p>
+						<div id="carouselControlsLyricMaster" class="col-11 carousel slide" data-interval="false" data-ride="carousel">
+						  <div class="carousel-inner" role="listbox">
+						    <div class="carousel-item active">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/gdNdWSPIzA0" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						    <div class="carousel-item">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/-A1YozziLb8" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						    <div class="carousel-item">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/2iExb9k0UO0" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						  </div>
+					  		<a class="carousel-control-prev video-left-arrow" href="#carouselControlsLyricMaster" role="button" data-slide="prev">
+						    <span class="carousel-control-prev-icon"  aria-hidden="true"></span>
+						    <span class="sr-only">Previous</span>
+						  </a>
+						  <a class="carousel-control-next video-right-arrow" href="#carouselControlsLyricMaster" role="button" data-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="sr-only">Next</span>
+						  </a>
+						</div>
+
+					</div>
+					</div>
+				<!--segundo links para source code y download-->
+					<div class="row">
+						<div class="col-12 hide-large" style="margin-top: 20px;">
+							<!--<a href="">Source code</a>-->
+							<p style="margin-top: 5px;"><a href="https://drive.google.com/open?id=0B5NwILD66CipVkd6UjZkckR1NDg">Download the project</a></p>
+						</div>
+					</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extra7" class="col-md-8 hidden" data-toggle="collapse" href="#extra7" aria-expanded="false" aria-controls="extra2">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extra7" class="col-md-8" data-toggle="collapse" href="#extra7" aria-expanded="false" aria-controls="extra2">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT HOLDER LIRYCS MASTER--->
+
+		<!-- PROYECT HOLDER LOWPOLY-->
+		<div class="container-fluid c2">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a class="project-title" data-toggle="collapse" href="#extra5" aria-expanded="false" aria-controls="extra4">
+					  <h3>Low poly Generator</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">Low poly generator is a image processing software that transform you to a low-poly version of yourself.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-lp1" >
+						<img  id = "img-extra5" class="proyect-image" src="img/lp-icon.jpg" > <!-- EL ID REPRESENTA SU NOMBRE EN EL EXTRA DEL 3 PANEL -->
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extra5">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-sm-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">The low poly generator project uses the image processing library OpenCV, with the help of a Microsoft Kinect 360 Camera to detect the users body and calculate the representation of the person made by triangules to resemble a low poly 3D model of the user.   
+						</p>
+						<p class="col-lg-10 info-text ">
+							<b>How does it work?</b> 
+							<br>The procedure to generate the low poly image is based on taking advantage of the capabilities of the Microsoft Kinect for filtering the user's body (it can detect as many as 4 people at the same time), 
+							then that image is passed on to the OpenCV method that applies 5 filters over the image (grayscale, blur, edge filter, blur over the edge filter, edge detect), 
+							to create a image representing the body with it's more important features as white lines.<br>
+							Finally a Delaunay triangulation algorithm is used over the image to join the white parts of the filtered image by triangules, and then use the center point of the triangule color to color all the triangule. 
+							This project was inspired by <a href="https://web.archive.org/web/20150324104008/http://jsdo.it/hedger/tIod">forked: Triangulation Image Generator</a> and uses some of it's code under MIT License, as also some OpenCV example codes.
+							</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle ">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-lp1" >
+								<img  class="proyect-body-image col-5" src="img/lp1-icon.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-lp2" >
+								<img  class="proyect-body-image col-5" src="img/lp2.jpg" >
+							</a>
+						</div>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-lp3" >
+								<img  class="proyect-body-image col-5" src="img/lp3.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-lp4" >
+								<img  class="proyect-body-image col-5" src="img/lp4.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<!--<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								<a href="">Source code</a>
+								<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+							</div>-->
+						</div>
+					</div>
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large ">Video</p>
+					 	<div class="embed-responsive embed-responsive-16by9  center-block">
+								<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/mQgimMdp61I" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+					</div>
+				<!--segundo links para source code y download-->
+					<div class="row">
+						<!-- <div class="col-12 hide-large" style="margin-top: 20px;">
+							<a href="">Source code</a>
+							<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+						</div>-->
+					</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extra5" class="col-md-8 hidden" data-toggle="collapse" href="#extra5" aria-expanded="false" aria-controls="extra2">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extra5" class="col-md-8" data-toggle="collapse" href="#extra5" aria-expanded="false" aria-controls="extra2">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT HOLDER LOWPOLY-->
+
+		<!-- PROYECT HOLDER SNAPCHATICO-->
+		<div id="solar" class="container-fluid c2">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a class="project-title" data-toggle="collapse" href="#extraSnapchatico" aria-expanded="false" aria-controls="extraSnapchatico">
+					  <h3>Snapchatico</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">Snapchatico is a proof of concept of the use of OpenCV and Dlib for the recognition and masking of the human face.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-sf" >
+						<img  id = "img-extraSnapchatico" class="proyect-image" src="img/s-icon.jpg" >
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extraSnapchatico">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">Snapchatico uses a conventional webcam to retrieve and modify the face of the user by overlaping a mask over the original face.
+						Snapchatico uses code of the incredible work by Enox Software, <a href="https://github.com/EnoxSoftware/FaceMaskExample">FaceMask Example</a> 
+						based on Dlib library for detecting the user face, and then uses OpenCV to remap the original face of the mask to fit the user's face.
+						Snapchatico uses the shape_predictor_68_face_landmarks.dat (68 points) database of Dlib to recognize the face of the user.
+						</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-s1" >
+								<img  class="proyect-body-image col-5" src="img/s1.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-s2" >
+								<img  class="proyect-body-image col-5" src="img/s2.jpg" >
+							</a>
+						</div>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-s3" >
+								<img  class="proyect-body-image col-5" src="img/s3.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-s4" >
+								<img  class="proyect-body-image col-5" src="img/s5.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<!--<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								<a href="">Source code</a>
+								<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+							</div>-->
+						</div>
+					</div>
+					<!--Panel del video-->
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large">Video</p>
+					 	<div class="embed-responsive embed-responsive-16by9  center-block">
+								<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/nWJQK9jmJ7Q" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+				</div>
+				<!--segundo links para source code y download-->
+					<div class="row">
+						<!-- <div class="col-12 hide-large" style="margin-top: 20px;">
+							<a href="">Source code</a>
+							<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+						</div>-->
+					</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extraSnapchatico" class="col-md-8 hidden" data-toggle="collapse" href="#extraSnapchatico" aria-expanded="false" aria-controls="extraSnapchatico">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extraSnapchatico" class="col-md-8" data-toggle="collapse" href="#extraSnapchatico" aria-expanded="false" aria-controls="extraSnapchatico">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT HOLDER SNAPCHATICO-->
+
+		<!-- PROYECT HOLDER Sistema SolAR-->
+		<div class="container-fluid c2">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a class="project-title" data-toggle="collapse" href="#extra6" aria-expanded="false" aria-controls="extra4">
+					  <h3>Solar System AR</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">This Generación E 2014 award winning project uses an android device to generate 3D models of our solar system over information cards.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-ss1" >
+						<img  id = "img-extra6" class="proyect-image" src="img/ss-icon.jpg" > <!-- EL ID REPRESENTA SU NOMBRE EN EL EXTRA DEL 3 PANEL -->
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extra6">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">
+
+						</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle ">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-ss1" >
+								<img  class="proyect-body-image col-5" src="img/ss1.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-ss2" >
+								<img  class="proyect-body-image col-5" src="img/ss2.jpg" >
+							</a>
+						</div>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-ss3" >
+								<img  class="proyect-body-image col-5" src="img/ss3.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-ss4" >
+								<img  class="proyect-body-image col-5" src="img/ss4.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								If you want to know more about the project <a href="../media/#alife">click here!</a>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large ">Video</p>
+					 	<div class="embed-responsive embed-responsive-16by9  center-block">
+								<iframe class="embed-responsive-item"  src="https://www.youtube.com/embed/p--tYygvZMk" frameborder="0" allowfullscreen" frameborder="0" allowfullscreen></iframe>
+						</div>
+					</div>
+					</div>
+				<!--segundo links para source code y download-->
+						<div class="row"><!--Links al source code y download -->
+							<div class="col-12 hide-large" style="margin-top: 20px;">
+								If you want to know more about the project <a href="../media/#alife">click here!</a>
+							</div>
+						</div>
+					</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extra6" class="col-md-8 hidden" data-toggle="collapse" href="#extra6" aria-expanded="false" aria-controls="extra2">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extra6" class="col-md-8" data-toggle="collapse" href="#extra6" aria-expanded="false" aria-controls="extra2">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT HOLDER Sistema SolAR--->
+
+		<!-- PROYECT HOLDER INTERACTIV DINOS-->
+		<div  class="container-fluid c1">
+			<div class="row"> <!-- Row titulo y subtitulo -->
+				<div class="col-md-2"></div> <!-- definición del margen izquierdo-->
+				<div class="col-md-5">
+					<a id="titulo1" class="project-title" data-toggle="collapse" href="#extraDino" aria-expanded="false" aria-controls="extra1">
+					  <h3>Interactive dinosaurs</h3><!--Titulo del proyecto-->
+				  	</a>
+		 	 		<p class="subtext">With this project the user can take control of a carnivore or herbivore dinosaur.</p> <!--subtexto del proyecto-->
+				</div>
+				<div class="col-md-2"> <!--icono circular del proyecto-->
+					<a href="" data-toggle="modal" data-target= "#modal-dino" >
+						<img  id = "img-extraDino" class="proyect-image" src="img/dino-icon.jpg" >
+					</a>
+				</div>
+			</div>
+			<div class="collapse" id="extraDino">
+				<div class="row">
+
+					<div class="col-2"></div>
+
+					<div  class="col-md-4">
+					<div class="row"><!--datos extra proyecto-->
+						<p class="col-lg-10 info-text">
+							Interactive dinosaurs was created with the purpose of teaching dinosaurs facts in a fun and interactive way.
+							The user can choose between a carnivore and herbivore dinosaur and control it to make him walk, eat, drink, and even attack or protect itself. 
+						</p>
+					</div>
+						<!--IMAGENES DEL PROYECTO-->
+						<p class="subtitle ">Images</p>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-dino" >
+								<img  class="proyect-body-image col-5 center-block" src="img/dino1.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-dino2" >
+								<img  class="proyect-body-image col-5" src="img/dino2.jpg" >
+							</a>
+						</div>
+						<div class="row">
+							<a href="" data-toggle="modal" data-target= "#modal-dino3" >
+								<img  class="proyect-body-image col-5" src="img/dino3.jpg" >
+							</a>
+							<a href="" data-toggle="modal" data-target= "#modal-dino4" >
+								<img  class="proyect-body-image col-5" src="img/dino4.jpg" >
+							</a>
+						</div>
+						<div class="row"><!--Links al source code y download -->
+							<!--<div class="col-12 hide-medium hide-small" style="margin-top: 20px;">
+								<a href="">Source code</a>
+								<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+							</div>-->
+						</div>
+					</div>
+					<div class="col-md-6" style="margin-top: 10px;">
+						<p class="subtitle hide-large">Video</p>
+						<div id="carouselControlsDino" class="col-11 carousel slide" data-interval="false" data-ride="carousel">
+						  <div class="carousel-inner" role="listbox">
+  							    <div class="carousel-item active">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/EkMIyAua9zM" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+						    <div class="carousel-item">
+							 	<div class="embed-responsive embed-responsive-16by9  center-block">
+										<iframe class="embed-responsive-item" src="https://www.youtube.com/embed/cQ5APLZcBFs" frameborder="0" allowfullscreen></iframe>
+								</div>
+						    </div>
+
+						  </div>
+					  		<a class="carousel-control-prev video-left-arrow" href="#carouselControlsDino" role="button" data-slide="prev">
+						    <span class="carousel-control-prev-icon"  aria-hidden="true"></span>
+						    <span class="sr-only">Previous</span>
+						  </a>
+						  <a class="carousel-control-next video-right-arrow" href="#carouselControlsDino" role="button" data-slide="next">
+						    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+						    <span class="sr-only">Next</span>
+						  </a>
+						</div>
+
+					</div>
+				</div>
+				<!--segundo links para source code y download-->
+				<div class="row">
+					<!--<div class="col-12 hide-large" style="margin-top: 20px;">
+						<a href="">Source code</a>
+						<p style="margin-top: 5px;"><a href="">Download the project</a></p>
+					</div>-->
+				</div>
+			</div>
+			<div class="row">
+
+				<div class="col-sm-2"></div>
+				<!-- Links para expandir la info -->
+				<a id ="contract-extraDino" class="col-md-8 hidden" data-toggle="collapse" href="#extraDino" aria-expanded="false" aria-controls="extraDino">
+			  		Hide <i class="fa fa-caret-up"></i>
+				</a>
+				<a id="expand-extraDino" class="col-md-8" data-toggle="collapse" href="#extraDino" aria-expanded="false" aria-controls="extraDino">
+			  		Show more <i class="fa fa-caret-down"></i>
+				</a>
+			</div>
+			<hr class="limiter">
+		</div>
+		<!-- FIN PROYECT INTERACTIV DINOS-->
+
+	</div>
+		<!--<hr>-->
+
+		<nav aria-label="Page navigation example">
+		  <ul class="pagination justify-content-center">
+		    <li class="page-item">
+		      <a class="page-link" href="index.html" tabindex="-1">Previous</a>
+		    </li>
+		    <li class="page-item"><a class="page-link" href="index.html">1</a></li>
+		    <li class="page-item active"><a class="page-link" href="#">2</a></li>
+		 	<li class="page-item"><a class="page-link" href="page3.html">3</a></li>
+		    <li class="page-item">
+		      <a class="page-link" href="page3.html">Next</a>
+		    </li>
+		  </ul>
+		</nav>
+		<!-- CONTACT INFORMATION -->
+
+		<div id = "contact-info" class="container-fluid" >
+			<div class="container">
+			<h1 style="text-align: center; padding-top: 40px;">CONTACT</h1>
+			<h3 style="text-align: center;  padding-top: 15px"> 
+				<p>"Some inspirational quote."</p>
+				<p style="margin-bottom: 30px;">- Some important guy</p>
+			</h3> 
+			<hr style="background-color: white;">
+			<div class="row" style="margin-top: 30px;">
+				<br>
+					<div class="col-sm-2"></div>
+					<div class="col-10">
+						<div class="row">
+							<p><a href="" class="contact-link">
+								<img class="contact-img" src="../img/phone.png">(+506) 61993846
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="" class="contact-link"> 
+								<img class="contact-img" src="../img/gmail.png">jsolanof.cr@gmail.com
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-small hide-medium"">
+								<img class="contact-img" src="../img/linked.png">https://www.linkedin.com/in/juan-carlos-solano-bb914a144/
+							</a></p>
+							<p><a href="https://www.linkedin.com/in/juan-carlos-solano-bb914a144/" class="contact-link hide-large">
+								<img class="contact-img" src="../img/linked.png">Juan Carlos Solano
+							</a></p>
+						</div>
+						<div class="row">
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-small  hide-medium">  
+								<img class="contact-img" src="../img/twitter.png">https://twitter.com/jsolano2794
+							</a></p>
+							<p><a href="https://twitter.com/jsolano2794" class="contact-link hide-large">  
+								<img class="contact-img" src="../img/twitter.png">jsolano2794
+							</a></p>
+						</div>
+					</div>
+			</div>
+			
+			</div>
+		</div>
+		<!-- FIN CONTACT INFORMATION -->		
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+	<script src= "../js/jsolano-tech.js" type="text/javascript"></script>
+	
+<!-- MODALS -->
+
+<div id="modal-sf" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/sf.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-s1" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/s1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-s2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/s2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-s3" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/s3.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-s4" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/s5.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-lp1" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lp1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-lp2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lp2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-lp3" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lp3.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-lp4" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lp4.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-ss1" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/ss1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-ss2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/ss2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-ss3" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/ss3.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-ss4" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/ss4.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="modal-lm1" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lm1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-lm2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lm2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-lm3" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lm3.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-lm4" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/lm4.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-dino" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"> <!-- SANDBOX MODALS -->
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/dino1.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-dino2" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/dino2.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="modal-dino3" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/dino3.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="modal-dino4" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+  <div class="modal-dialog  modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal">&times;</button>
+      </div>
+      <div class="modal-body">
+		<img class="img-fluid img-centered" src="img/dino4.jpg">
+      </div>
+    </div>
+  </div>
+</div>
+<!-- FIN MODALS -->	
+</body>
+</html>

@@ -1,0 +1,448 @@
+
+body {
+font-family: 'Open Sans', sans-serif;	
+/*font-family: 'Verdana', sans-serif;*/	
+font-size: 18px;
+}
+
+.navbar {
+    -webkit-transition: all 0.6s ease-out; /*En el caso que el usuario use safari*/
+    transition: all 0.6s ease-out;
+}
+
+.navbar.scrolled {
+   	background: rgb(0, 0, 0); //IE
+    background: rgba(0, 0, 0, 1); //NON-IE
+}
+
+.paralax {
+	padding-top: 100px;
+	background-image: url("../img/fondo2.jpg"); 
+	opacity: .8;
+	height: 100vh;
+	color: gray;
+	/*font-family: "Open Sans";*/
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+
+}
+
+hr {
+	border: none;
+	height: 2px;
+	/*width: 1200px;*/
+	width: 100%;
+	color: #333;
+	background-color:#333; 
+}
+
+hr.short {
+	border: none;
+	height: 2px;
+	/*width: 1200px;*/
+	width: 75%;
+	color: #333;
+	background-color:#333; 
+}
+
+hr.white-format{
+	margin-top: 30px;
+	margin-bottom: 30px;
+	background-color: white; 
+	color: white;
+	width: 50%;
+	height: 6px;
+}
+
+hr.limiter{
+	border: none;
+	height: 1px;
+	/*width: 1200px;*/
+	width: 100%;
+	color: #333;
+	background-color:#333; 
+}
+
+p.subtext{
+	font-style: italic;
+	font-size: 16px;
+	color: #808080;
+	text-align: justify;
+}
+
+p.welcome-subtext{
+	font-style: italic;
+	font-size: 16px;
+	color: #808080;
+}
+
+p.subtitle{
+	font-size: 18px;
+	font-weight: bold;
+	color: black;
+}
+
+p.info-text{
+	font-size: 16px;
+	color: #808080;
+	text-align: justify;
+}
+
+
+
+@media all and (min-width: 770px) { /*Large*/
+	h1{
+	    font-size: 80px;
+
+	  }
+
+ 	h2{
+    font-size: 60px;
+	 	}
+
+		.contact-link{
+		color: #bfbfbf;
+	}
+
+	.hide-large{
+		display: none;
+	}
+
+	.proyect-body-image{
+		padding-bottom: 20px;
+		max-width: 200px;
+		display: block;		
+	}
+
+	.center-text-large{
+		text-align: center;
+	}
+
+
+	.jumbotron{
+	background-color: #012b39;
+	background-image: url("../projects/img/huevos(back).jpg");
+	 background-attachment: fixed;
+	background-position: top;
+	background-size: cover;
+	position: relative;
+	text-align: center;
+	color: white;
+	margin-bottom: 80px;
+	}
+
+
+}
+
+@media all and (max-width: 769px) and (min-width: 600px) {/*Medium*/
+	h1{
+	    font-size: 12vw;
+	  }
+
+		h2{
+		font-size: 8vw;
+  	}
+
+	.hide-medium{
+		display: none;
+	}
+
+		.contact-link{
+		color: #bfbfbf;
+		font-size: 3vw;
+	}
+
+	.proyect-body-image{
+		padding-bottom: 20px;
+		max-width: 300px;
+		display: block;		
+		margin: 0 auto;
+	}
+
+	.center-text-medium{
+		text-align: center;
+	}
+
+	.jumbotron{
+	background-color: #012b39;
+	background-image: url("../projects/img/back.jpg");
+	 background-attachment: fixed;
+	background-position: top;
+	background-size: cover;
+	position: relative;
+	text-align: center;
+	color: white;
+	margin-bottom: 80px;
+	}
+
+
+}
+
+@media all and (max-width: 599px) and (min-width: 50px) {/*Small*/
+	h1{
+	    font-size: 12vw;
+	  }
+
+		h2{
+    	font-size: 4vw;
+ 		}
+
+		.contact-link{
+		color: #bfbfbf;
+		font-size: 4vw;
+	}
+
+	.hide-small{
+		display: none;
+	}
+	.proyect-body-image{
+		padding-bottom: 20px;
+		max-width: 300px;
+		display: block;		
+		margin: 0 auto;
+	}
+
+	.center-text-small{
+		text-align: center;
+	}
+
+
+	.jumbotron{
+	background-color: #012b39;
+	background-image: url("../projects/img/back.jpg");
+	 background-attachment: fixed;
+	background-position: top;
+	background-size: cover;
+	position: relative;
+	text-align: center;
+	color: white;
+	margin-bottom: 80px;
+	}
+
+
+}
+
+
+.center-text {
+	text-align: center;
+}
+
+
+.paralax-text{
+	size: "60";
+	padding-top: 15vh;
+	text-align: center;
+	font-size: 120px;
+	color: white;
+}
+
+.welcome-box{
+	/*height: 25vh;*/
+	padding-top: 70px;
+	padding-bottom: 70px;
+	min-height: 20px;
+	/*background-color: #e2e2e2; */
+	text-align: center;
+	/*color: #505050;*/
+}
+
+#content-box{
+
+	background-color: white;
+}
+
+.row-margen{
+	padding-top: 100px;
+}
+
+.profile-picture{
+	float: none;
+	border-radius: 100%;
+	padding: auto;			
+}
+
+.details{
+	text-align: center;
+}
+
+.nav-link {
+    /*-webkit-transition: all 0.6s ease-out; /*En el caso que el usuario use safari
+    transition: all 0.6s ease-out;*/
+	/*margin-left: 120px;*/
+	color: white;
+	font-family: 'Montserrat', sans-serif;
+}
+
+.navbar a {
+    color: white!important; /* No deberia usar important, debo buscar otra forma de ovveride text-decoration: none; en navbar*/ 
+}
+
+
+.move-me{
+	color: white;
+}
+
+#about-section{
+	min-height: 300px;
+
+}
+
+#projects {
+	min-height: 500px;
+}
+
+#contact-info{
+	background-color: #2b2b2b;
+	color: #bfbfbf;
+	min-height: 450px;
+}
+
+.contact-img {
+	max-width: 50px;
+	/*padding-right: 10px;*/
+	margin-right: 20px;
+}
+
+.thumbnail-image{
+	max-width: 400px;
+	display: block;
+}
+
+.thumbnail-image:hover {
+	opacity: .8;
+}
+
+.contact-link:hover {
+	color: white;
+	text-decoration: none;
+}
+
+.project-object {
+	margin-bottom: 80px;
+}
+
+.proyect-image{
+	width: 100px;
+	height: 100px;
+	border-radius: 100%;
+	margin-top: 0px;
+}
+
+.proyect-image:hover {
+	opacity: 0.6;
+}
+
+.images-space-y{
+	margin-bottom: 30px;
+}
+
+.proyect-body-image:hover{
+	opacity: 0.6;
+}
+
+.project-title {
+	width: 100%;
+	text-decoration: none;
+	color: #565656;
+}
+
+.project-title:hover {
+	text-decoration: none;
+	color: black;
+}
+
+.project-title:visited {
+	text-decoration: none;
+	color: black;
+}
+
+.project-title:active {
+	text-decoration: none;
+	color: black;
+}
+
+.modal-body {
+    position: relative;
+    overflow-y: auto;
+    max-height: 800px;
+    padding: 15px;		
+}
+
+.hidden {
+	display: none;
+}
+
+.black{
+	color: black;
+}
+.white{
+	color: white;
+}
+
+.carousel-body{
+	/*height: 100px;
+	width: 800px;*/
+	/*max-height: 100px;*/
+}
+.carousel-image{
+	max-width: 100%;
+}
+
+.video{
+	/*max-width: 400px;*/
+
+}
+
+.center-block {
+  display: table;
+  margin: 0 auto;
+}
+
+.video-left-arrow{
+	max-height: 40px; 
+	background-color: black; 
+	margin-top: auto; 
+	margin-bottom: auto;
+	margin-left: 15px;
+	max-width: 40px; 
+}
+
+
+.video-right-arrow{
+	max-height: 40px; 
+	background-color: black; 
+	margin-top: auto; 
+	margin-bottom: auto;
+	margin-right: 15px;
+	max-width: 40px; 
+}
+
+
+.jumbotron-media{
+background-image: url("../media/img/back.jpg");
+}
+
+.img-center {
+	float: none;
+    display: block;
+    margin: 0 auto;
+}
+
+.panel-image{
+	max-width: 400px;
+	width: 100%;
+}
+
+#page-picker{
+	font-size: 20px;
+	font-weight: bold;
+	margin-top: 50px;
+	margin-bottom: 50px;
+	text-align: center;
+}
+
+.text-justify {
+  text-align: justify;
+}

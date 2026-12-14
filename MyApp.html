@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+    <script src="https://use.fontawesome.com/f6f5a677b5.js"></script>
+  
+  <style type="text/css">
+      
+        body {
+          position: relative;
+          background-color: #dce1e8;
+          /*background-image: url("sunset.jpg")*/
+			/*background-image: url("img/img5.jpg");*/
+			background-size:100% auto;
+
+        }
+
+        .opacidad{
+        	opacity : 0.6;
+        }
+
+      .jumbotron{
+      	
+		background-color: #012b39;
+		/*opacity: .8;
+		background-color: #black;
+      	background-image: url("img/img2.jpg");*/
+        background-image: url("img/img5.jpg");
+        background-position: top;
+        background-size: cover;
+        position: relative;
+        text-align: center;
+        color: white;
+	   	/*-webkit-text-stroke-width: .1px;
+   		-webkit-text-stroke-color: black;*/
+      }
+
+      .contenido{
+        text-align: center;
+      }
+
+      .input-margen{
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .card-img-top{
+            max-height: 100%;
+    		max-width: 100%;
+      }
+
+      .bottom-menu{
+      	background-image: url("img/img5.jpg");
+      	 background-position: center; 
+        background-color: #1f405b;
+        background-size: 100%;
+        color: black;
+        height: 600px;
+        text-align: center;
+        margin: 100px auto 0 auto;
+
+      }
+
+     .delineado {
+    color: white;
+    text-shadow:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000; 
+	}
+
+  .bottom-text{
+    padding-top: 200px;
+  }
+
+  #img-app{
+    padding-top: 30px;
+    width: 300px;
+  }
+
+  .input-group{
+  	width: 300px;
+  	margin: 50px auto 0 auto;
+  	float: none;
+
+  }
+
+
+  </style>
+    
+  </head>
+  <body data-spy="scroll" data-target=".navbar">
+
+    <div class="navbar navbar-toggleable-md navbar-light bg-faded fixed-top"> <!-- nabvar-light hace las letras opacas, navbar-toggable-sm la hace que sea lineal en pantalla mientras sea mayor a small -->
+
+    <button id="toggler" class="navbar-toggler-right navbar-toggler" type="button" data-toggle="collapse" data-target="#barra"> <!-- Data toggle colapse, hace que la accion del boton sea colapsar lo que esta dentor del id de target, la clase nabar toggler hace que el objeto solo aparezca cuando es necesario, togler right hace que aparezca ala derecha -->
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    
+        <div class="navbar-brand"><!-- Navbar brand lo hace icono de marca -->
+          <a class="navbar-brand" href="#">
+    			<img src="img/logo.png" width="80.57" height="30" alt=""> <!-- alt es para que mustre otro icono o algo sino encontró el de src -->
+  			</a>
+
+            My App
+        </div>    
+        <div class="collapse navbar-collapse" id="barra"> <!-- collapse hace que los objetos dentro de este div desaparezcan al estrechar, navbar-collapse hace que solo lo haga cuando la navbar llega al punto donde es necesario hacerlo-->
+            <ul class="navbar-nav mr-auto"> <!-- mr-auto hace que los objetos se distribuyan en la pantalla horizontalmente -->
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#download">Download the App</a></li>
+
+            </ul>
+            <form class="form-inline my-2 my-lg-0" id="inputs"> <!-- Form inline hace que ambose sigan en linea en lugar de colpsar uno debajo del otro -->
+                <input class="form-control mr-sm-2" type="email" placeholder="Email" name=""> <!-- form control lo que hace es darle un tema al input para que se vea mejor -->
+                <input class="form-control mr-sm-2" type="password" placeholder="password" name=""> <!-- mr es el spacing de row osea horizontal -->
+                <button class="btn btn-success my-2 my-sm-0" type="submit"> Login </button> <!-- btn-sucess hace el boton verde btn-outline-sucess solo el borde, submit hace que envie todos los inputs --> 
+            </form>
+        </div>
+    </div>
+   	 <div class="jumbotron align-self-center" id="home">
+        <div>
+            <h1 class="display-3">My Awesome App!</h1> <!-- Display cambia el estilo de font y entre menor el numero más grande -->
+            <h5 class="lead  col col-md-auto">This is why YOU should download this fantastic app!</h5> <!-- Lead es otro estilo de font y lo hace menos visible -->
+            <hr class="my-4"> <!-- el my es el margen en el axis y osea margin too y margin bottom -->
+            <h6 class="lead">Want to know more? Join our mailing list!</h6> 
+            <div class="input-group">
+            <span class="input-group-addon" id="basic-addon1">@</span>
+            <input type="email" class="form-control mr-sm-1" name="" placeholder="Your email" id="email">
+            <button class="btn btn-primary" type="submit"> Sign up </button>
+            </div>            
+           
+        </div>
+    </div>
+	<!-- <div id="carousel" class="carousel slide" data-ride="carousel">
+
+	    <ol class="carousel-indicators">
+	        <li data-target="#carousel" data-slide-to="0" class="active"></li>
+	        <li data-target="#carousel" data-slide-to="1"></li>
+	        <li data-target="#carousel" data-slide-to="2"></li>
+	    </ol>
+	    
+
+	    <div class="carousel-inner">
+	        
+	        <div class="item active">
+	            <img src="img/img5.jpg" alt="Slide 1" />
+	        </div>
+	        <div class="item">
+	            <img src="img/img5.jpg" alt="Slide 2" />
+	        </div>
+	        <div class="item">
+	            <img src="img/img5.jpg" alt="Slide 3" />
+	        </div>
+	    </div> 
+	    <a href="#carousel" class="left carousel-control" data-slide="prev">
+	        <span class="glyphicon glyphicon-chevron-left"></span>
+	    </a>
+	    <a href="#carousel" class="right carousel-control" data-slide="next">
+	        <span class="glyphicon glyphicon-chevron-right"></span>
+	    </a>
+	</div>-->
+
+    <div class="contenido opacidad" id="about">
+        <h1> Why This App Is Awesome </h1>
+        <h3 class="lead">Sumary, it just is, trust me.</h3>
+    </div>
+
+    <div class="card-deck opacidad"> <!--Card deck a diferencia de card group deja un espacio entre las cartas -->
+        <div class="card width: 40rem;">
+            <img class="card-img-top col-sm-4" src="img/img4.jpg">
+            <div class="card-block">
+                <h4 class="card-title"><i class="fa fa-archive" aria-hidden="true"></i> Card Title</h4>
+                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ut ultrices mi. Cras fermentum ex tellus, vitae fringilla lectus placerat in. Maecenas maximus sed lorem in placerat. Sed rutrum, est non condimentum auctor, arcu erat pretium lorem, in vestibulum tellus metus eget lacus. Aenean mollis nec dolor a imperdiet. Proin eros augue, mollis id metus at, vulputate tincidunt ex. Morbi molestie fringilla orci vel sollicitudin.</p> 
+            </div>
+        </div>
+        <div class="card">
+            <img class="card-img-top col-sm-4" src="img/img4.jpg">
+            <div class="card-block">
+                <h4 class="card-title"><i class="fa fa-handshake-o" aria-hidden="true"></i> Card Title</h4>
+                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ut ultrices mi. Cras fermentum ex tellus, vitae fringilla lectus placerat in. Maecenas maximus sed lorem in placerat. Sed rutrum, est non condimentum auctor, arcu erat pretium lorem, in vestibulum tellus metus eget lacus. Aenean mollis nec dolor a imperdiet. Proin eros augue, mollis id metus at, vulputate tincidunt ex. Morbi molestie fringilla orci vel sollicitudin.</p> 
+            </div>
+        </div>
+        <div class="card">
+            <img class="card-img-top col-sm-4" src="img/img4.jpg">
+            <div class="card-block">
+                <h4 class="card-title"><i class="fa fa-user-circle" aria-hidden="true"></i> Card Title</h4>
+                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ut ultrices mi. Cras fermentum ex tellus, vitae fringilla lectus placerat in. Maecenas maximus sed lorem in placerat. Sed rutrum, est non condimentum auctor, arcu erat pretium lorem, in vestibulum tellus metus eget lacus. Aenean mollis nec dolor a imperdiet. Proin eros augue, mollis id metus at, vulputate tincidunt ex. Morbi molestie fringilla orci vel sollicitudin.</p> 
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-menu opacidad" id="download">
+        <div class="bottom-text">
+            <h1 class="display-3 delineado">Download the app!</h1>
+            <h6 class="lead ">Really, you should download this app! </h6> 
+            <a href=""> <img id="img-app" src="img/app-store.png"> </a>
+        </div>
+    </div>
+
+    
+
+   <!-- <nav class="navbar navbar-toggleable-md navbar-light bg-faded">
+  <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <a class="navbar-brand" href="#">Navbar</a>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Link</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" href="#">Disabled</a>
+      </li>
+    </ul>
+    <form class="form-inline my-2 my-lg-0">
+      <input class="form-control mr-sm-2" type="text" placeholder="Search">
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+-->
+
+
+    <!-- jQuery first, then Tether, then Bootstrap JS. -->
+    <script src="https://code.jquery.com/jquery-3.1.1.slim.min.js" integrity="sha384-A7FZj7v+d/sdmMqp/nOQwliLvUsJfDHW+k9Omg/a/EheAdgtzNs3hpfag6Ed950n" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+
+    <script>
+    	//$("#carousel").carousel();
+        $('body').scrollspy({ target: '.navbar' })
+        $("div.navbar-fixed-top").autoHidingNavbar();
+    </script>
+  </body>
+</html>
